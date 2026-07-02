@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+_env
+.venv/
+*.mp3
+out/
+dump*.txt
+one_pass_dump.txt
